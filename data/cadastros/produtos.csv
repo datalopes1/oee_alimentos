@@ -1,0 +1,12 @@
+sku;descricao;linha;peso_nominal_g;velocidade_nominal_pac_min
+BIS-REC-CHOC-140;Biscoito recheado chocolate 140 g;L1;140;120
+BIS-REC-MOR-140;Biscoito recheado morango 140 g;L1;140;120
+BIS-REC-CHOC-90;Biscoito recheado chocolate 90 g;L1;90;150
+BIS-CRK-200;Biscoito cream cracker 200 g;L2;200;90
+BIS-AGS-200;Biscoito água e sal 200 g;L2;200;90
+BIS-CRK-400;Biscoito cream cracker 400 g;L2;400;60
+MAS-ESP-500;Massa espaguete 500 g;L3;500;80
+MAS-PAR-500;Massa parafuso 500 g;L3;500;70
+MAS-PEN-500;Massa penne 500 g;L3;500;70
+ACH-PO-400;Achocolatado em pó 400 g;L4;400;50
+ACH-PO-800;Achocolatado em pó 800 g;L4;800;35

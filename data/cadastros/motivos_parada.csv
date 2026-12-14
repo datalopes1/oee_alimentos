@@ -1,0 +1,10 @@
+cod_motivo;descricao;grupo;entra_no_oee
+M01;Limpeza programada;Programada;N
+M02;Manutenção preventiva;Programada;N
+M10;Troca de produto (setup);Operação;S
+M11;Ajuste de máquina;Operação;S
+M20;Quebra mecânica;Manutenção;S
+M21;Falha elétrica;Manutenção;S
+M30;Falta de embalagem;Logística;S
+M31;Falta de matéria-prima;Logística;S
+M40;Aguardando liberação da qualidade;Qualidade;S
